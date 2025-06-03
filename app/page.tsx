@@ -65,11 +65,15 @@ export default function OrbitecLandingPage() {
                   </p>
                 </div>
                 <div className="flex flex-col gap-2 min-[400px]:flex-row">
-                  <Button size="lg" className="bg-black hover:bg-gray-800 text-white">
-                    📥 Quiero mi guía gratuita
+                  <Button size="lg" className="bg-black hover:bg-gray-800 text-white" asChild>
+                    <a href="https://drive.google.com/file/d/1AlMYIf46g59tHa6VDqhpTSxZH9_Q-Trt/view?usp=drive_link" target="_blank" rel="noopener noreferrer">
+                      📥 Quiero mi guía gratuita
+                    </a>
                   </Button>
-                  <Button variant="outline" size="lg" className="border-black text-black hover:bg-gray-100">
-                    🧪 Hacer autoevaluación
+                  <Button variant="outline" size="lg" className="border-black text-black hover:bg-gray-100" asChild>
+                    <a href="https://tally.so/r/3l11dN" target="_blank" rel="noopener noreferrer">
+                      🧪 Hacer autoevaluación
+                    </a>
                   </Button>
                 </div>
               </div>
@@ -299,15 +303,21 @@ export default function OrbitecLandingPage() {
                   </li>
                 </ul>
                 <div className="flex flex-col gap-2 pt-4 sm:flex-row">
-                  <Button size="lg" className="bg-black hover:bg-gray-800 text-white">
-                    📥 Descargar guía gratuita
+                  <Button size="lg" className="bg-black hover:bg-gray-800 text-white" asChild>
+                    <a href="https://drive.google.com/file/d/1AlMYIf46g59tHa6VDqhpTSxZH9_Q-Trt/view?usp=drive_link" target="_blank" rel="noopener noreferrer">
+                      📥 Descargar guía gratuita
+                    </a>
                   </Button>
-                  <Button variant="outline" size="lg" className="border-black text-black hover:bg-gray-100">
-                    🧪 Hacer autoevaluación
+                  <Button variant="outline" size="lg" className="border-black text-black hover:bg-gray-100" asChild>
+                    <a href="https://tally.so/r/3l11dN" target="_blank" rel="noopener noreferrer">
+                      🧪 Hacer autoevaluación
+                    </a>
                   </Button>
                 </div>
-                <Button variant="outline" size="lg" className="border-black text-black hover:bg-gray-100 sm:w-fit">
-                  📞 Solicitar asesoría personalizada
+                <Button variant="outline" size="lg" className="border-black text-black hover:bg-gray-100 sm:w-fit" asChild>
+                  <a href="https://tally.so/r/w4yyvk" target="_blank" rel="noopener noreferrer">
+                    📞 Solicitar asesoría personalizada
+                  </a>
                 </Button>
               </div>
               <div className="flex items-center justify-center">

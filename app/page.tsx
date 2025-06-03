@@ -35,15 +35,10 @@ export default function OrbitecLandingPage() {
           </nav>
 
           <div className="flex items-center space-x-4">
-            <Button
-              variant="outline"
-              size="sm"
-              className="hidden md:inline-flex border-black text-black hover:bg-gray-100"
-            >
-              Iniciar Sesión
-            </Button>
-            <Button size="sm" className="bg-black hover:bg-gray-800 text-white">
-              Contactar
+            <Button size="sm" className="bg-black hover:bg-gray-800 text-white" asChild>
+              <a href="https://tally.so/r/w4yyvk" target="_blank" rel="noopener noreferrer">
+                Contactar
+              </a>
             </Button>
           </div>
         </div>

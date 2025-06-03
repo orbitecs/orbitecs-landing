@@ -71,7 +71,7 @@ export default function OrbitecLandingPage() {
                 <div className="relative">
                   <div className="absolute inset-0 bg-gradient-to-r from-gray-200 to-gray-300 rounded-3xl blur-3xl opacity-20"></div>
                   <Image
-                    src="/placeholder.svg?height=400&width=600"
+                    src="/images/hero/hero.png"
                     width="600"
                     height="400"
                     alt="Cumplimiento Normativo"
@@ -303,7 +303,7 @@ export default function OrbitecLandingPage() {
               </div>
               <div className="flex items-center justify-center">
                 <Image
-                  src="/placeholder.svg?height=400&width=500"
+                  src="/images/services/caso-actual.png"
                   width="500"
                   height="400"
                   alt="Ley de Protección de Datos"

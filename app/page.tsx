@@ -65,11 +65,6 @@ export default function OrbitecLandingPage() {
                   </p>
                 </div>
                 <div className="flex flex-col gap-2 min-[400px]:flex-row">
-                  <Button size="lg" className="bg-black hover:bg-gray-800 text-white" asChild>
-                    <a href="https://drive.google.com/file/d/1AlMYIf46g59tHa6VDqhpTSxZH9_Q-Trt/view?usp=drive_link" target="_blank" rel="noopener noreferrer">
-                      📥 Quiero mi guía gratuita
-                    </a>
-                  </Button>
                   <Button variant="outline" size="lg" className="border-black text-black hover:bg-gray-100" asChild>
                     <a href="https://tally.so/r/3l11dN" target="_blank" rel="noopener noreferrer">
                       🧪 Hacer autoevaluación
@@ -295,19 +290,10 @@ export default function OrbitecLandingPage() {
                 <ul className="space-y-2 text-gray-600">
                   <li className="flex items-center space-x-2">
                     <CheckCircle className="h-5 w-5 text-black" />
-                    <span>📄 Una guía gratuita con buenas prácticas</span>
-                  </li>
-                  <li className="flex items-center space-x-2">
-                    <CheckCircle className="h-5 w-5 text-black" />
                     <span>🧪 Una autoevaluación online para saber tu nivel de preparación</span>
                   </li>
                 </ul>
                 <div className="flex flex-col gap-2 pt-4 sm:flex-row">
-                  <Button size="lg" className="bg-black hover:bg-gray-800 text-white" asChild>
-                    <a href="https://drive.google.com/file/d/1AlMYIf46g59tHa6VDqhpTSxZH9_Q-Trt/view?usp=drive_link" target="_blank" rel="noopener noreferrer">
-                      📥 Descargar guía gratuita
-                    </a>
-                  </Button>
                   <Button variant="outline" size="lg" className="border-black text-black hover:bg-gray-100" asChild>
                     <a href="https://tally.so/r/3l11dN" target="_blank" rel="noopener noreferrer">
                       🧪 Hacer autoevaluación

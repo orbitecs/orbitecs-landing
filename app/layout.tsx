@@ -6,8 +6,9 @@ import GoogleAnalytics from './components/GoogleAnalytics'
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: 'Orbitecs - Cumplimiento Normativo',
-  description: 'Asesorías prácticas en cumplimiento normativo para empresas chilenas',
+  title: 'Orbitecs · Servicios de cumplimiento normativo',
+  description:
+    'Apoyamos a empresas chilenas en su cumplimiento normativo: sets documentales listos para implementar, asesoría especializada y acompañamiento.',
 }
 
 export default function RootLayout({

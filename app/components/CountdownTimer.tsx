@@ -1,73 +1,58 @@
-'use client';
+"use client"
 
-import { useEffect, useState } from 'react';
-import { motion } from 'framer-motion';
+import { useEffect, useState } from "react"
 
-const CountdownTimer = () => {
-  const [timeLeft, setTimeLeft] = useState({
-    days: 0,
-    hours: 0,
-    minutes: 0,
-    seconds: 0
-  });
+const TARGET_DATE = new Date("2026-12-01T00:00:00-03:00").getTime()
+const EMPTY_TIME = { days: 0, hours: 0, minutes: 0, seconds: 0 }
+
+export default function CountdownTimer() {
+  const [timeLeft, setTimeLeft] = useState<typeof EMPTY_TIME | null>(null)
 
   useEffect(() => {
-    const targetDate = new Date('2026-12-01T00:00:00');
+    const updateTimeLeft = () => setTimeLeft(calculateTimeLeft())
+    updateTimeLeft()
 
-    const calculateTimeLeft = () => {
-      const now = new Date();
-      const difference = targetDate.getTime() - now.getTime();
+    const timer = window.setInterval(updateTimeLeft, 1000)
+    return () => window.clearInterval(timer)
+  }, [])
 
-      if (difference > 0) {
-        setTimeLeft({
-          days: Math.floor(difference / (1000 * 60 * 60 * 24)),
-          hours: Math.floor((difference / (1000 * 60 * 60)) % 24),
-          minutes: Math.floor((difference / 1000 / 60) % 60),
-          seconds: Math.floor((difference / 1000) % 60)
-        });
-      }
-    };
-
-    calculateTimeLeft();
-    const timer = setInterval(calculateTimeLeft, 1000);
-
-    return () => clearInterval(timer);
-  }, []);
-
-  const timeBlocks = [
-    { label: 'Días', value: timeLeft.days },
-    { label: 'Horas', value: timeLeft.hours },
-    { label: 'Minutos', value: timeLeft.minutes },
-    { label: 'Segundos', value: timeLeft.seconds }
-  ];
+  const displayTime = timeLeft ?? EMPTY_TIME
+  const blocks = [
+    { label: "Días", value: displayTime.days },
+    { label: "Horas", value: displayTime.hours },
+    { label: "Minutos", value: displayTime.minutes },
+    { label: "Segundos", value: displayTime.seconds },
+  ]
 
   return (
-    <div className="w-full max-w-4xl mx-auto">
-      <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-        {timeBlocks.map((block, index) => (
-          <motion.div
-            key={block.label}
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: index * 0.1, duration: 0.5 }}
-            whileHover={{ scale: 1.05 }}
-            className="bg-white rounded-lg shadow-lg p-4 text-center border border-gray-200"
-          >
-            <motion.div 
-              key={block.value}
-              initial={{ scale: 0.5 }}
-              animate={{ scale: 1 }}
-              transition={{ type: "spring", stiffness: 200, damping: 10 }}
-              className="text-3xl font-bold text-gray-900 mb-1"
-            >
-              {block.value.toString().padStart(2, '0')}
-            </motion.div>
-            <div className="text-sm text-gray-600">{block.label}</div>
-          </motion.div>
-        ))}
-      </div>
+    <div
+      className="mt-8 grid grid-cols-4 border-y border-ink/15"
+      aria-label="Tiempo restante para la entrada en vigencia"
+      aria-live="off"
+    >
+      {blocks.map((block) => (
+        <div
+          key={block.label}
+          className="border-r border-ink/10 px-2 py-5 last:border-r-0 sm:px-4"
+        >
+          <div className="font-mono text-2xl font-semibold tabular-nums sm:text-3xl">
+            {timeLeft ? String(block.value).padStart(2, "0") : "—"}
+          </div>
+          <div className="mt-1 text-[10px] uppercase tracking-[.08em] text-ink/50 sm:text-xs">
+            {block.label}
+          </div>
+        </div>
+      ))}
     </div>
-  );
-};
+  )
+}
 
-export default CountdownTimer; 
+function calculateTimeLeft() {
+  const difference = Math.max(0, TARGET_DATE - Date.now())
+  return {
+    days: Math.floor(difference / 86_400_000),
+    hours: Math.floor((difference / 3_600_000) % 24),
+    minutes: Math.floor((difference / 60_000) % 60),
+    seconds: Math.floor((difference / 1_000) % 60),
+  }
+}

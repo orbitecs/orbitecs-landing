@@ -1,0 +1,304 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-06T03:47:59.607881+00:00",
+  "title": "Design System: Orbitecs",
+  "extensions": {
+    "colorMeta": {
+      "accent": {
+        "role": "primary",
+        "displayName": "Cobalt signal",
+        "tonalRamp": [
+          "oklch(15% 0.23908 267.57)",
+          "oklch(26% 0.23908 267.57)",
+          "oklch(38% 0.23908 267.57)",
+          "oklch(49% 0.23908 267.57)",
+          "oklch(61% 0.23908 267.57)",
+          "oklch(72% 0.23908 267.57)",
+          "oklch(84% 0.23908 267.57)",
+          "oklch(95% 0.23908 267.57)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Mineral paper",
+        "tonalRamp": [
+          "oklch(15% 0.00265 106.45)",
+          "oklch(26% 0.00265 106.45)",
+          "oklch(38% 0.00265 106.45)",
+          "oklch(49% 0.00265 106.45)",
+          "oklch(61% 0.00265 106.45)",
+          "oklch(72% 0.00265 106.45)",
+          "oklch(84% 0.00265 106.45)",
+          "oklch(95% 0.00265 106.45)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Graphite ink",
+        "tonalRamp": [
+          "oklch(15% 0.00667 258.37)",
+          "oklch(26% 0.00667 258.37)",
+          "oklch(38% 0.00667 258.37)",
+          "oklch(49% 0.00667 258.37)",
+          "oklch(61% 0.00667 258.37)",
+          "oklch(72% 0.00667 258.37)",
+          "oklch(84% 0.00667 258.37)",
+          "oklch(95% 0.00667 258.37)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Working graphite",
+        "tonalRamp": [
+          "oklch(15% 0.01232 261.76)",
+          "oklch(26% 0.01232 261.76)",
+          "oklch(38% 0.01232 261.76)",
+          "oklch(49% 0.01232 261.76)",
+          "oklch(61% 0.01232 261.76)",
+          "oklch(72% 0.01232 261.76)",
+          "oklch(84% 0.01232 261.76)",
+          "oklch(95% 0.01232 261.76)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Silver rule",
+        "tonalRamp": [
+          "oklch(15% 0.00423 271.36)",
+          "oklch(26% 0.00423 271.36)",
+          "oklch(38% 0.00423 271.36)",
+          "oklch(49% 0.00423 271.36)",
+          "oklch(61% 0.00423 271.36)",
+          "oklch(72% 0.00423 271.36)",
+          "oklch(84% 0.00423 271.36)",
+          "oklch(95% 0.00423 271.36)"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "Clean white",
+        "tonalRamp": [
+          "oklch(15% 0.00000 0.00)",
+          "oklch(26% 0.00000 0.00)",
+          "oklch(38% 0.00000 0.00)",
+          "oklch(49% 0.00000 0.00)",
+          "oklch(61% 0.00000 0.00)",
+          "oklch(72% 0.00000 0.00)",
+          "oklch(84% 0.00000 0.00)",
+          "oklch(95% 0.00000 0.00)"
+        ]
+      },
+      "inset-paper": {
+        "role": "neutral",
+        "displayName": "Inset paper",
+        "tonalRamp": [
+          "oklch(15% 0.00132 106.42)",
+          "oklch(26% 0.00132 106.42)",
+          "oklch(38% 0.00132 106.42)",
+          "oklch(49% 0.00132 106.42)",
+          "oklch(61% 0.00132 106.42)",
+          "oklch(72% 0.00132 106.42)",
+          "oklch(84% 0.00132 106.42)",
+          "oklch(95% 0.00132 106.42)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Largest page introduction."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section-level statements with local responsive ranges."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Case example titles; smaller medium-weight variants support the process list."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Explanatory copy in bounded text columns."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Semibold action labels."
+      }
+    },
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "Shared directional transitions and entry animations."
+      },
+      {
+        "name": "control-color",
+        "value": "250ms",
+        "purpose": "Primary-button color response."
+      },
+      {
+        "name": "control-transform",
+        "value": "350ms",
+        "purpose": "Button/arrow movement and disclosure entry."
+      },
+      {
+        "name": "parallax-spring",
+        "value": "stiffness: 110; damping: 30; mass: .25",
+        "purpose": "Shared section movement maps [0,.5,1] progress to [distance,0,-distance]."
+      },
+      {
+        "name": "hero-parallax-spring",
+        "value": "stiffness: 100; damping: 28; mass: .3",
+        "purpose": "Hero scroll smoothing."
+      },
+      {
+        "name": "hero-depth",
+        "value": "ring: rotate 0deg to 38deg, y 0px to 130px, scale 1 to 1.12; orbit: rotate 0deg to -55deg; flow: y 0px to -72px",
+        "purpose": "Distinct scroll speeds separate the material object, orbit lines, and illustrative information."
+      },
+      {
+        "name": "hero-ambient",
+        "value": "7s easeInOut; y [0,-16,0]; rotate [0,1.8,0]",
+        "purpose": "Repeats while the hero is visible and the page is active."
+      },
+      {
+        "name": "heading-reveal",
+        "value": "1100ms; translateY 34px to 0; clip-path inset(0 0 12% 0) to inset(0 0 0 0)",
+        "purpose": "One-time heading entry at a 0.2 intersection threshold."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "wide-hero-min",
+        "value": "1600px"
+      },
+      {
+        "name": "compact-desktop-max",
+        "value": "1150px"
+      },
+      {
+        "name": "stacked-max",
+        "value": "850px"
+      },
+      {
+        "name": "phone-max",
+        "value": "560px"
+      },
+      {
+        "name": "compact-phone-max",
+        "value": "365px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary action",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Graphite commercial action with an outward-moving SVG arrow.",
+      "html": "<a class=\"ds-button\" href=\"#contacto\">Hablemos de tu proyecto <svg width=\"19\" height=\"19\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 7h10v10M7 17 17 7\"/></svg></a>",
+      "css": ".ds-button{display:inline-flex;align-items:center;justify-content:center;gap:25px;min-height:56px;padding:16px 23px;border:0;border-radius:12px;background:#17191c;color:#fff;font:600 14px/1.4 Inter,sans-serif;text-decoration:none;cursor:pointer;transition:background-color .25s,color .25s,transform .35s cubic-bezier(.16,1,.3,1)}.ds-button svg{transition:transform .35s cubic-bezier(.16,1,.3,1)}.ds-button:hover{background:#35383e;transform:translateY(-2px)}.ds-button:hover svg{transform:translate(3px,-3px)}.ds-button:focus-visible{outline:3px solid #2d4bea;outline-offset:5px;border-radius:4px;}"
+    },
+    {
+      "name": "Header action",
+      "kind": "button",
+      "refersTo": "button-header",
+      "description": "The compact header variant shares the main action states.",
+      "html": "<a class=\"ds-button ds-button-header\" href=\"#contacto\">Hablemos <svg width=\"19\" height=\"19\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 7h10v10M7 17 17 7\"/></svg></a>",
+      "css": ".ds-button{display:inline-flex;align-items:center;justify-content:center;gap:25px;min-height:56px;padding:16px 23px;border:0;border-radius:12px;background:#17191c;color:#fff;font:600 14px/1.4 Inter,sans-serif;text-decoration:none;cursor:pointer;transition:background-color .25s,color .25s,transform .35s cubic-bezier(.16,1,.3,1)}.ds-button svg{transition:transform .35s cubic-bezier(.16,1,.3,1)}.ds-button:hover{background:#35383e;transform:translateY(-2px)}.ds-button:hover svg{transform:translate(3px,-3px)}.ds-button:focus-visible{outline:3px solid #2d4bea;outline-offset:5px;border-radius:4px;}.ds-button-header{min-height:48px;padding:12px 23px;gap:15px;font-size:17px}"
+    },
+    {
+      "name": "Text action",
+      "kind": "button",
+      "refersTo": "text-link",
+      "description": "Underlined secondary link with an expanding arrow gap.",
+      "html": "<a class=\"ds-text-link\" href=\"#contacto\">Cuéntanos tu idea <svg width=\"19\" height=\"19\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 7h10v10M7 17 17 7\"/></svg></a>",
+      "css": ".ds-text-link{display:inline-flex;align-items:center;gap:12px;width:fit-content;padding-bottom:6px;border-bottom:1px solid currentColor;color:#17191c;font:600 14px/1.6 Inter,sans-serif;text-decoration:none;transition:gap .35s cubic-bezier(.16,1,.3,1),color .25s}.ds-text-link:hover{gap:20px}.ds-text-link:focus-visible{outline:3px solid #2d4bea;outline-offset:5px;border-radius:4px;}"
+    },
+    {
+      "name": "Desktop navigation",
+      "kind": "nav",
+      "description": "Open white navigation with fine animated link underlines.",
+      "html": "<nav class=\"ds-navigation\" aria-label=\"Navegación principal\"><a href=\"#servicios\">Soluciones</a><a href=\"#cimientos\">Cimientos</a><a href=\"#proceso\">Cómo trabajamos</a></nav>",
+      "css": ".ds-navigation{display:flex;flex-wrap:wrap;gap:32px;background:#fff}.ds-navigation a{position:relative;padding:12px 0;color:#17191c;font:500 17px/1.6 Inter,sans-serif;text-decoration:none}.ds-navigation a::after{content:\"\";position:absolute;left:0;right:0;bottom:7px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.16,1,.3,1)}.ds-navigation a:hover::after{transform:scaleX(1)}.ds-navigation a:focus-visible{outline:3px solid #2d4bea;outline-offset:5px;border-radius:4px;}"
+    },
+    {
+      "name": "Case selector",
+      "kind": "custom",
+      "refersTo": "tab-selected",
+      "description": "Three ruled choices; selected and unselected visual states are shown. Full tab behavior lives in the application.",
+      "html": "<div class=\"ds-tabs\" role=\"tablist\" aria-label=\"Ejemplos por área\"><button role=\"tab\" aria-selected=\"true\">Operaciones</button><button role=\"tab\" aria-selected=\"false\" tabindex=\"-1\">Atención</button><button role=\"tab\" aria-selected=\"false\" tabindex=\"-1\">Conocimiento</button></div>",
+      "css": ".ds-tabs{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #d9dadd;border-bottom:1px solid #d9dadd}.ds-tabs button{padding:24px;border:0;background:transparent;color:#595d64;font:500 15px/1.6 Inter,sans-serif;cursor:pointer;transition:color .3s,background-color .3s}.ds-tabs button+button{border-left:1px solid #d9dadd}.ds-tabs button[aria-selected=\"true\"]{background:#17191c;color:#fff}.ds-tabs button:not([aria-selected=\"true\"]):hover{background:#e9eaeb;color:#17191c}.ds-tabs button:focus-visible{outline:3px solid #2d4bea;outline-offset:5px;border-radius:4px;}"
+    },
+    {
+      "name": "Process node",
+      "kind": "card",
+      "refersTo": "flow-node",
+      "description": "A compact document/process object on inset paper, using a real SVG icon.",
+      "html": "<div class=\"ds-flow-node\"><svg width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z\"/><path d=\"M14 2v6h6M10 9H8M16 13H8M16 17H8\"/></svg><span>Solicitud</span></div>",
+      "css": ".ds-flow-node{min-width:0;height:114px;background:#f9f9f8;color:#17191c;border:1px solid #c9cbce;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px}.ds-flow-node span{font:600 13px/1.3 Inter,sans-serif;text-align:center}"
+    },
+    {
+      "name": "Illustrative-example badge",
+      "kind": "chip",
+      "description": "A functional example disclosure placed beside the illustrative process, never a section eyebrow.",
+      "html": "<span class=\"ds-example-badge\">Ejemplo ilustrativo</span>",
+      "css": ".ds-example-badge{display:inline-block;background:#f9f9f8;border:1px solid #b8bfd9;padding:4px 13px;border-radius:24px;color:#2b409b;font:500 12px/1.6 Inter,sans-serif}"
+    },
+    {
+      "name": "Foundation disclosure",
+      "kind": "custom",
+      "description": "A native dark disclosure brightens when open and turns its chevron.",
+      "html": "<details class=\"ds-foundation\" open><summary><span>Datos útiles</span><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"/></svg></summary><div><p>Ordenamos las fuentes y la calidad de la información para que la solución trabaje con el contexto correcto.</p></div></details>",
+      "css": ".ds-foundation{border:1px solid #52555e;border-radius:12px;overflow:hidden;background:#25282e;color:#f7f7f5;transition:background .35s,border-color .35s}.ds-foundation[open]{border-color:#8290bd;background:#2c303a}.ds-foundation summary{list-style:none;display:flex;align-items:center;gap:16px;padding:21px 24px;cursor:pointer;font:500 16px/1.6 Inter,sans-serif}.ds-foundation summary::-webkit-details-marker{display:none}.ds-foundation summary svg{margin-left:auto;transition:transform .35s}.ds-foundation[open] summary svg{transform:rotate(180deg)}.ds-foundation>div{padding:0 24px 22px 61px}.ds-foundation p{margin:0;color:#c2c7d5;font:400 13px/1.75 Inter,sans-serif}.ds-foundation summary:focus-visible{outline:3px solid #bcc6ff;outline-offset:5px;border-radius:4px}.ds-foundation[open]>div{animation:ds-detail-enter .35s cubic-bezier(.16,1,.3,1) both}@keyframes ds-detail-enter{from{transform:translateY(-5px)}to{transform:translateY(0)}}"
+    },
+    {
+      "name": "FAQ disclosure",
+      "kind": "custom",
+      "description": "A flat native disclosure bounded by fine rules.",
+      "html": "<details class=\"ds-faq\"><summary><span>¿Tengo que cambiar mis herramientas actuales?</span><svg width=\"19\" height=\"19\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" aria-hidden=\"true\"><path d=\"M12 5v14M5 12h14\"/></svg></summary><p>Partimos de tus herramientas y plataformas. Revisamos sus posibilidades de integración y proponemos los cambios necesarios según el caso.</p></details>",
+      "css": ".ds-faq{border-top:1px solid #d9dadd;border-bottom:1px solid #d9dadd;color:#17191c;background:#f6f6f4}.ds-faq summary{display:flex;justify-content:space-between;gap:22px;align-items:center;cursor:pointer;list-style:none;padding:24px 0;font:500 15px/1.6 Inter,sans-serif}.ds-faq summary::-webkit-details-marker{display:none}.ds-faq summary svg{color:#595d64;transition:transform .3s;flex-shrink:0}.ds-faq[open] summary svg{transform:rotate(45deg)}.ds-faq p{margin:0;padding:0 34px 24px 0;color:#595d64;font:400 14px/1.85 Inter,sans-serif}.ds-faq summary:focus-visible{outline:3px solid #2d4bea;outline-offset:5px;border-radius:4px;}.ds-faq[open] p{animation:ds-detail-enter .35s cubic-bezier(.16,1,.3,1) both}@keyframes ds-detail-enter{from{transform:translateY(-5px)}to{transform:translateY(0)}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Taller digital de precisión",
+    "overview": "Orbitecs combines a clear mineral-paper reading surface with graphite typography, a brushed-metal focal object, and fine circular construction lines. The result feels deliberate and capable: large geometric headlines introduce an idea, while compact process diagrams make the idea concrete. Cobalt is an occasional signal inside the machinery, rather than a blanket brand wash.\n\nDepth comes from material, layering, and visible movement. Native scrolling drives separate layers at different speeds; the content remains available while it moves. The original black PNG logo is an identity asset, preserved at its original proportions. This record describes the implemented public landing page; it does not import the unrelated global component-library palette into the landing system.",
+    "keyCharacteristics": [
+      "Mineral paper and graphite provide the reading field.",
+      "Sora headlines contrast with straightforward Inter body copy.",
+      "Thin rules and circular geometry connect otherwise open layouts.",
+      "Cobalt identifies intelligence, focus, and progress.",
+      "Visible parallax gives objects and information distinct planes."
+    ],
+    "rules": [
+      {
+        "name": "The Cobalt Signal Rule",
+        "body": "Reserve saturated cobalt for intelligence, focus, and progress; keep ordinary primary actions graphite.",
+        "section": "colors"
+      },
+      {
+        "name": "The Geometric Voice Rule",
+        "body": "Use Sora for actual headings and Inter for explanation and controls; express hierarchy through scale and weight rather than invented uppercase eyebrows.",
+        "section": "typography"
+      },
+      {
+        "name": "The Material Depth Rule",
+        "body": "Build depth with the metal object, fine orbit lines, tonal layers, and relative movement; retain flat reading surfaces.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do preserve the original PNG logo and its proportions.",
+      "Do pair Sora headings with Inter explanation and controls.",
+      "Do retain thin rules, open reading space, and circular construction geometry.",
+      "Do keep related copy in one motion group and reserve space for moving layers on narrow screens.",
+      "Do label illustrative diagrams clearly and preserve semantic tab and disclosure controls."
+    ],
+    "donts": [
+      "Don't make cobalt the dominant background for ordinary content or primary commercial buttons.",
+      "Don't turn every content block into a raised card.",
+      "Don't replace the original logo with a redrawn approximation.",
+      "Don't present a process diagram as a video or add a playback-style trigger to it."
+    ]
+  }
+}

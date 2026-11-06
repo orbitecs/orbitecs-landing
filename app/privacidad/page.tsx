@@ -5,6 +5,9 @@ export const metadata: Metadata = {
   title: "Política de Privacidad · Orbitecs",
   description:
     "Cómo Orbitecs recopila, utiliza y protege tus datos personales conforme a la Ley N° 19.628 y la Ley N° 21.719.",
+  alternates: {
+    canonical: "https://orbitecs.com/privacidad",
+  },
 }
 
 export default function PrivacidadPage() {
@@ -12,13 +15,12 @@ export default function PrivacidadPage() {
     <LegalPageLayout
       eyebrow="Legal"
       title="Política de Privacidad."
-      lastUpdated="6 de mayo de 2026"
+      lastUpdated="6 de noviembre de 2026"
     >
       <p>
-        Esta política aplica a <strong>orbitecs.com</strong> y{" "}
-        <strong>store.orbitecs.com</strong>, ambos operados por Orbitecs
-        ("nosotros", "nos"). Al visitar nuestros sitios o adquirir nuestros
-        productos y servicios, aceptas el tratamiento de datos descrito a
+        Esta política aplica a <strong>orbitecs.com</strong>, operado por Orbitecs
+        ("nosotros", "nos"). Al visitar nuestro sitio o contratar nuestros
+        servicios, aceptas el tratamiento de datos descrito a
         continuación.
       </p>
 
@@ -26,13 +28,12 @@ export default function PrivacidadPage() {
         <ul className="list-disc space-y-2 pl-5 marker:text-ink/40">
           <li>
             Datos personales que nos entregas voluntariamente: nombre, correo
-            electrónico, teléfono, datos de facturación y dirección de envío.
+            electrónico, teléfono y datos de facturación.
           </li>
           <li>
             Información de pago procesada por nuestros proveedores de pago
             seguros (no almacenamos datos completos de tarjetas).
           </li>
-          <li>Historial de compras y descargas.</li>
           <li>
             Información técnica capturada automáticamente: dirección IP,
             navegador, dispositivo, páginas visitadas, cookies y ubicación
@@ -49,19 +50,18 @@ export default function PrivacidadPage() {
         <p>Utilizamos tus datos para:</p>
         <ul className="list-disc space-y-2 pl-5 marker:text-ink/40">
           <li>
-            Prestar nuestros servicios: procesar pagos, entregar descargas y
-            atender tus solicitudes de asesoría.
+            Prestar nuestros servicios: procesar pagos y
+            atender tus solicitudes.
           </li>
           <li>
             Comunicarnos contigo: actualizaciones, respuestas a consultas y
-            soporte post-venta.
+            soporte.
           </li>
           <li>
-            Enviarte información sobre toolkits, novedades normativas y
-            servicios relacionados de Orbitecs.
+            Enviarte información sobre servicios relacionados de Orbitecs.
           </li>
           <li>
-            Analizar el uso de los sitios para mejorar la experiencia.
+            Analizar el uso del sitio para mejorar la experiencia.
           </li>
           <li>
             Cumplir con obligaciones legales y prevenir fraude.
@@ -72,8 +72,8 @@ export default function PrivacidadPage() {
       <LegalSection num="03" title="Marketing y comunicaciones">
         <ul className="list-disc space-y-2 pl-5 marker:text-ink/40">
           <li>
-            Si nos entregas tus datos durante una compra o consulta, podremos
-            enviarte información sobre servicios y productos similares de
+            Si nos entregas tus datos durante una contratación o consulta, podremos
+            enviarte información sobre servicios similares de
             Orbitecs.
           </li>
           <li>
@@ -145,7 +145,7 @@ export default function PrivacidadPage() {
         <ul className="list-disc space-y-2 pl-5 marker:text-ink/40">
           <li>
             Usamos cookies propias y de terceros para recordar preferencias,
-            analizar el uso de los sitios y entregar comunicaciones
+            analizar el uso del sitio y entregar comunicaciones
             relevantes.
           </li>
           <li>
@@ -180,7 +180,7 @@ export default function PrivacidadPage() {
 
       <LegalSection num="09" title="Menores de edad">
         <p>
-          Nuestros sitios y productos están dirigidos a empresas y
+          Nuestro sitio y servicios están dirigidos a empresas y
           profesionales mayores de edad. No recolectamos conscientemente
           datos de menores de 13 años.
         </p>
@@ -195,7 +195,7 @@ export default function PrivacidadPage() {
       </LegalSection>
 
       <p className="rounded-lg border border-ink/10 bg-ink/[0.02] p-5 text-sm leading-relaxed text-ink/65">
-        Al utilizar nuestros sitios o adquirir nuestros productos y
+        Al utilizar nuestro sitio o contratar nuestros
         servicios, reconoces haber leído y comprendido esta Política de
         Privacidad.
       </p>

@@ -1,4 +1,4 @@
-import CountdownTimer from '@/components/CountdownTimer';
+import CountdownTimer from '@/app/components/CountdownTimer';
 import { motion } from 'framer-motion';
 
 export default function Home() {
@@ -17,4 +17,4 @@ export default function Home() {
       </div>
     </main>
   );
-} 
+}

@@ -1,6 +1,6 @@
 # Landing pública — /
 
-Mode: Persuade. Pymes que quieren automatizar procesos. Acción: conversar sobre un proceso concreto mediante contacto@orbitecs.com.
+Mode: Persuade. Pymes que quieren automatizar procesos. Acción: agendar una reunión sobre un proceso concreto mediante https://calendly.com/contacto-orbitecs/30min. Por solicitud del usuario, la landing no muestra correo ni enlaces mailto.
 
 Usuario aprobó `.impeccable/mocks/option-a.png` y reiteró: «Este es el logo original, toma la primera y construye considerando el logo original». El logo debe servirse desde public/brand/orbitecs-logo.png sin redibujar. El color azul no es obligatorio; se usa como acento puntual, no como identidad dominante.
 
@@ -19,7 +19,7 @@ Dirección: taller digital de precisión. Fondo claro por lectura en oficina, gr
 | Servicios | HTML y explorador interactivo | Automatización, desarrollo a medida, cimientos de IA |
 | Cimientos | Diagrama HTML/CSS interactivo | Datos, conexiones, control; detalles legibles incluso sin JS |
 | Proceso | Lista ordenada | Diagnóstico, piloto, integración, evolución |
-| FAQ y contacto | HTML details + enlaces mailto | Sin simulación de envíos ni backend inventado |
+| FAQ y contacto | HTML details + enlaces a Calendly | Reserva en la URL proporcionada por el usuario; sin backend inventado |
 
 No testimonios, métricas ni clientes ficticios. Navegación móvil con disclosure y Escape, foco visible. Mantener rutas legales, Instagram y analytics. El usuario retiró explícitamente los toolkits: quitar oferta, enlaces y referencias legales de ese producto.
 

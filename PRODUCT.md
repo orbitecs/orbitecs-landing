@@ -24,7 +24,7 @@ Nombre: Orbitecs. Logo negro proporcionado por el usuario: círculos concéntric
 
 ## Evidence on Hand
 
-Sitio existente: https://www.orbitecs.com/. Contacto publicado: contacto@orbitecs.com. Repositorio confirmado por el usuario: orbitecs/orbitecs-landing. El dashboard de compliance es otro producto y no forma parte de este cambio.
+Sitio existente: https://www.orbitecs.com/. El usuario sustituyó el correo público de la landing por reservas en https://calendly.com/contacto-orbitecs/30min. Repositorio confirmado por el usuario: orbitecs/orbitecs-landing. El dashboard de compliance es otro producto y no forma parte de este cambio.
 
 ## Product Principles
 

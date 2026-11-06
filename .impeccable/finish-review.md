@@ -23,3 +23,9 @@ El usuario pidió retirar el control con apariencia de video/play. Se eliminó s
 - El build mantiene las advertencias preexistentes de Browserslist. No se alteraron dependencias ni lockfiles.
 
 La revisión cubre la implementación local de la landing. No constituye despliegue a producción.
+
+## Actualización de contacto — Calendly
+
+Por solicitud posterior del usuario, la landing ya no presenta correo electrónico ni enlaces `mailto:`. Todos sus CTA comerciales y el acceso móvil a agenda enlazan a `https://calendly.com/contacto-orbitecs/30min`, centralizado en `lib/contact.ts`. Los textos jurídicos conservan sus canales específicos para consultas y ejercicio de derechos.
+
+Verificación: TypeScript y build correctos; nueve enlaces a la URL indicada y cero enlaces de correo en la ruta `/`. El calendario externo muestra Orbitecs SpA, reunión de 30 minutos y días con horarios disponibles; no se realizó ninguna reserva.

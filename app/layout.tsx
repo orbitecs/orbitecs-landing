@@ -53,7 +53,7 @@ export default function RootLayout({
         <template dangerouslySetInnerHTML={{ __html: `<!--
 THESIS: IA para pymes explicada mediante procesos conectados. El primer plano une una promesa concreta y una pieza en movimiento.
 OWN-WORLD: Taller digital, blanco mineral, grafito, plata cepillada y acento cobalto. Logo PNG original con centro negro; Sora geométrica para titulares.
-STORY: Reconocer una tarea repetitiva, explorar soluciones y cimientos, entender el proceso y escribir a Orbitecs.
+STORY: Reconocer una tarea repetitiva, explorar soluciones y cimientos, entender el proceso y agendar una reunión con Orbitecs.
 FIRST VIEWPORT: Titular grande a izquierda, aro metálico a derecha con flujo ilustrativo encima, CTA negro bajo el texto y navegación blanca superior.
 FORM: Dirección 3, seed ad753b61. Composición A aprobada por el usuario. Anillo raster, líneas SVG/CSS, controles semánticos; adaptación móvil en una columna.
 FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, and DESIGN.md

@@ -170,8 +170,6 @@
 .contactInner { position: relative; max-width: 980px; margin: auto; }
 .contact h2 { font-size: clamp(34px, 4.4vw, 60px); max-width: 960px; }
 .contactInner > p { max-width: 530px; margin: 28px auto 34px; color: #505762; font-size: 16px; line-height: 1.8; }
-.contactEmail { display: flex; align-items: center; justify-content: center; gap: 8px; width: fit-content; margin: 22px auto 0; font-size: 12px; }
-.contactEmail:hover { text-decoration: underline; text-underline-offset: 4px; }
 .contactOrbit { position: absolute; width: 800px; height: 800px; top: 35%; left: 50%; transform: translateX(-50%); z-index: -1; pointer-events: none; }
 .contactOrbit > div { position: absolute; inset: 0; }
 .contactOrbit span { position: absolute; inset: 0; border: 1px solid #c7ccd7; border-radius: 50%; }
@@ -341,7 +339,6 @@
   .contact h2 { font-size: 34px; }
   .contactInner > p { font-size: 14px; margin-top: 25px; }
   .contact .button { font-size: 12px; gap: 20px; }
-  .contactEmail { font-size: 11px; }
   .footer { padding: 32px 22px 24px; }
   .footerTop { display: grid; grid-template-columns: 1fr; gap: 22px; padding-bottom: 30px; }
   .footerLogo { width: 225px; margin-left: -5px; }

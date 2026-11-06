@@ -2,11 +2,11 @@ import Image from "next/image"
 import Link from "next/link"
 import { Sora } from "next/font/google"
 import { ArrowDown, ArrowRight, ArrowUpRight, Check, Plus } from "lucide-react"
+import { CALENDLY_URL } from "@/lib/contact"
 import { LandingHeader, HeroExperience, SolutionExplorer, FoundationExplorer, MotionEnhancements, ParallaxBlock, ContactOrbit } from "./components/AILandingInteractions"
 import styles from "./landing.module.css"
 
 const sora = Sora({ subsets: ["latin"], display: "swap", variable: "--font-orbitecs" })
-const contact = "mailto:contacto@orbitecs.com?subject=Quiero%20automatizar%20un%20proceso%20con%20IA"
 
 const process = [
   { title: "Encontramos el punto de partida.", text: "Escuchamos a tu equipo, revisamos las tareas que se repiten y elegimos una oportunidad con un objetivo claro.", result: "Un caso de uso y un alcance definido." },
@@ -34,7 +34,7 @@ export default function OrbitecsLandingPage() {
             <div className={styles.heroCopy}>
               <h1 id="hero-title">Menos tareas.<br />Más<br className={styles.desktopBreak} /> posibilidades.</h1>
               <p className={styles.heroLead}>Desarrollamos soluciones con IA y conectamos tus herramientas para que tu pyme avance.</p>
-              <a href="#contacto" className={`${styles.button} ${styles.buttonDark}`}>Conversemos sobre tu proyecto <ArrowUpRight aria-hidden="true" size={19} /></a>
+              <a href={CALENDLY_URL} className={`${styles.button} ${styles.buttonDark}`}>Agendar una reunión <ArrowUpRight aria-hidden="true" size={19} /></a>
               <a href="#servicios" className={styles.heroExplore}>Descubre lo que podemos construir <ArrowDown size={15} aria-hidden="true" /></a>
             </div>
             <HeroExperience />
@@ -61,7 +61,7 @@ export default function OrbitecsLandingPage() {
             <ParallaxBlock className={styles.foundationCopy} distance={65}>
               <h2 id="foundation-title" data-reveal>Las buenas ideas<br />necesitan una<br /><span>buena base.</span></h2>
               <p>La IA necesita información útil, herramientas conectadas y reglas claras. Preparamos esos cimientos para que puedas incorporarla a tus plataformas y seguir creciendo.</p>
-              <a href={contact} className={styles.textLink}>Preparemos tu empresa <ArrowUpRight size={20} aria-hidden="true" /></a>
+              <a href={CALENDLY_URL} className={styles.textLink}>Agendar una reunión <ArrowUpRight size={20} aria-hidden="true" /></a>
             </ParallaxBlock>
             <FoundationExplorer />
           </div>
@@ -71,7 +71,7 @@ export default function OrbitecsLandingPage() {
           <div className={styles.processIntro}>
             <h2 id="process-title" data-reveal>Del “esto nos quita tiempo”<br />al “ya está resuelto”.</h2>
             <p>Empezamos por una oportunidad concreta. Construimos contigo, paso a paso.</p>
-            <a href="#contacto" className={styles.textLink}>Cuéntanos tu idea <ArrowUpRight size={19} aria-hidden="true" /></a>
+            <a href={CALENDLY_URL} className={styles.textLink}>Agendar una reunión <ArrowUpRight size={19} aria-hidden="true" /></a>
           </div>
           <ol className={styles.processList}>{process.map((step, i) => (
             <li key={step.title}><span className={styles.stepNumber}>{String(i + 1).padStart(2, "0")}</span><div><h3>{step.title}</h3><p>{step.text}</p><span className={styles.stepResult}><ArrowRight size={15} aria-hidden="true" />{step.result}</span></div></li>
@@ -87,9 +87,8 @@ export default function OrbitecsLandingPage() {
           <ContactOrbit />
           <ParallaxBlock className={styles.contactInner} distance={36}>
             <h2 id="contact-title" data-reveal>Tu próxima gran mejora<br />empieza con una conversación.</h2>
-            <p>Cuéntanos qué tarea se repite, qué herramienta no conecta o qué idea quieres desarrollar. Busquemos un buen punto de partida.</p>
-            <a href={contact} className={`${styles.button} ${styles.buttonDark}`}>Hablemos de tu proyecto <ArrowUpRight size={20} aria-hidden="true" /></a>
-            <a href="mailto:contacto@orbitecs.com" className={styles.contactEmail}>contacto@orbitecs.com <ArrowUpRight size={14} aria-hidden="true" /></a>
+            <p>Elige un horario para conversar sobre qué tarea se repite, qué herramienta no conecta o qué idea quieres desarrollar.</p>
+            <a href={CALENDLY_URL} className={`${styles.button} ${styles.buttonDark}`}>Agendar una reunión <ArrowUpRight size={20} aria-hidden="true" /></a>
           </ParallaxBlock>
         </section>
       </main>

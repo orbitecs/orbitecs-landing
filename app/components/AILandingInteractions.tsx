@@ -5,6 +5,7 @@ import Link from "next/link"
 import { useEffect, useRef, useState, type ReactNode } from "react"
 import { motion, useInView, useScroll, useSpring, useTransform } from "framer-motion"
 import { ArrowRight, ArrowUpRight, Check, ChevronDown, Database, FileText, Layers3, Menu, MessagesSquare, Search, ShieldCheck, UserRound, Workflow, X } from "lucide-react"
+import { CALENDLY_URL } from "@/lib/contact"
 import styles from "../landing.module.css"
 
 const navigation = [{ name: "Soluciones", href: "#servicios" }, { name: "Cimientos", href: "#cimientos" }, { name: "Cómo trabajamos", href: "#proceso" }]
@@ -27,11 +28,11 @@ export function LandingHeader() {
           <Image src="/brand/orbitecs-logo.png" alt="ORBITECS" width={1657} height={488} sizes="(max-width: 600px) 180px, 228px" priority />
         </Link>
         <nav className={styles.desktopNav} aria-label="Navegación principal">{navigation.map(item => <a key={item.href} href={item.href}>{item.name}</a>)}</nav>
-        <a href="#contacto" className={`${styles.button} ${styles.headerCta}`}>Hablemos <ArrowUpRight size={16} aria-hidden="true" /></a>
+        <a href={CALENDLY_URL} className={`${styles.button} ${styles.headerCta}`}>Agendar <ArrowUpRight size={16} aria-hidden="true" /></a>
         <button ref={trigger} className={styles.menuToggle} type="button" aria-label={open ? "Cerrar menú" : "Abrir menú"} aria-expanded={open} aria-controls="mobile-navigation" onClick={() => setOpen(!open)}>{open ? <X size={22} /> : <Menu size={22} />}</button>
       </div>
       <nav id="mobile-navigation" className={styles.mobileNav} aria-label="Navegación móvil" hidden={!open}>
-        {[...navigation, { name: "Contacto", href: "#contacto" }].map(item => <a key={item.href} href={item.href} onClick={() => setOpen(false)}>{item.name}<ArrowUpRight size={18} aria-hidden="true" /></a>)}
+        {[...navigation, { name: "Agendar una reunión", href: CALENDLY_URL }].map(item => <a key={item.href} href={item.href} onClick={() => setOpen(false)}>{item.name}<ArrowUpRight size={18} aria-hidden="true" /></a>)}
       </nav>
     </header>
   )
@@ -137,7 +138,7 @@ export function SolutionExplorer() {
         <div key={item.name} id={`case-panel-${i}`} role={enhanced ? "tabpanel" : undefined} aria-labelledby={enhanced ? `case-tab-${i}` : undefined} tabIndex={enhanced ? 0 : undefined} hidden={enhanced && selected !== i} className={styles.casePanel}>
           <ParallaxBlock className={styles.caseCopy} distance={32}>
             <h3>{item.title}</h3><p>{item.description}</p><span className={styles.caseOffer}>{item.offer}</span>
-            <a className={styles.textLink} href={`mailto:contacto@orbitecs.com?subject=${encodeURIComponent(`IA para ${item.name.toLowerCase()} — Orbitecs`)}`}>Exploremos este caso <ArrowUpRight size={19} aria-hidden="true" /></a>
+            <a className={styles.textLink} href={CALENDLY_URL}>Agendar una reunión <ArrowUpRight size={19} aria-hidden="true" /></a>
           </ParallaxBlock>
           <ParallaxBlock className={styles.caseDemo} distance={-45}>
             <div className={styles.demoTop}><span>Así podría funcionar</span><span>Ejemplo ilustrativo</span></div>

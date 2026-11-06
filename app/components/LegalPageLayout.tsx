@@ -1,7 +1,7 @@
-import { Shield, ArrowLeft, Mail, Globe, Linkedin, Instagram, ArrowUpRight } from "lucide-react"
+import { ArrowLeft, Instagram } from "lucide-react"
+import Image from "next/image"
 import Link from "next/link"
 
-const STORE_URL = "https://store.orbitecs.com"
 const CONTACT_EMAIL = "contacto@orbitecs.com"
 const INSTAGRAM_URL = "https://www.instagram.com/orbitecs"
 
@@ -20,12 +20,16 @@ export function LegalPageLayout({
     <div className="flex flex-col min-h-screen bg-white text-ink antialiased selection:bg-ink selection:text-white">
       {/* Header */}
       <header className="sticky top-0 z-50 w-full border-b border-ink/10 bg-white/80 backdrop-blur supports-[backdrop-filter]:bg-white/60">
-        <div className="container flex h-16 items-center justify-between px-4 md:px-6">
-          <Link href="/" className="flex items-center space-x-2">
-            <div className="flex h-8 w-8 items-center justify-center rounded-md bg-ink">
-              <Shield className="h-4 w-4 text-white" strokeWidth={2.5} />
-            </div>
-            <span className="text-lg font-semibold tracking-tight">Orbitecs</span>
+        <div className="container flex min-h-16 flex-wrap items-center justify-between gap-x-4 gap-y-2 px-4 py-2 md:px-6">
+          <Link href="/" aria-label="Orbitecs, inicio" className="flex items-center">
+            <Image
+              src="/brand/orbitecs-logo.png"
+              alt="Orbitecs"
+              width={1657}
+              height={488}
+              style={{ width: 200, height: "auto" }}
+              priority
+            />
           </Link>
 
           <Link
@@ -72,7 +76,7 @@ export function LegalPageLayout({
               >
                 {CONTACT_EMAIL}
               </a>{" "}
-              y te respondemos en menos de 24 horas.
+              para conversar sobre tu consulta.
             </p>
           </footer>
         </article>
@@ -81,24 +85,28 @@ export function LegalPageLayout({
       {/* Footer */}
       <footer className="w-full border-t border-ink/10 bg-white">
         <div className="container px-4 md:px-6">
-          <div className="flex flex-col items-center gap-4 py-8 sm:flex-row">
-            <div className="flex items-center gap-2">
-              <div className="flex h-6 w-6 items-center justify-center rounded bg-ink">
-                <Shield className="h-3 w-3 text-white" strokeWidth={2.5} />
-              </div>
+          <div className="flex flex-col items-center gap-6 py-8 lg:flex-row">
+            <div className="flex flex-col items-center gap-3 lg:items-start">
+              <Link href="/" aria-label="Orbitecs, inicio">
+                <Image
+                  src="/brand/orbitecs-logo.png"
+                  alt="Orbitecs"
+                  width={1657}
+                  height={488}
+                  style={{ width: 200, height: "auto" }}
+                />
+              </Link>
               <p className="font-mono text-[11px] uppercase tracking-wider text-ink/55">
-                © 2025 Orbitecs · Todos los derechos reservados
+                © 2026 Orbitecs · Todos los derechos reservados
               </p>
             </div>
-            <nav className="flex flex-wrap gap-5 sm:ml-auto">
-              <a
-                href={STORE_URL}
-                target="_blank"
-                rel="noopener noreferrer"
+            <nav className="flex flex-wrap justify-center gap-5 lg:ml-auto">
+              <Link
+                href="/#servicios"
                 className="font-mono text-[11px] uppercase tracking-wider text-ink/55 hover:text-ink"
               >
-                Tienda
-              </a>
+                Soluciones
+              </Link>
               <a
                 href={`mailto:${CONTACT_EMAIL}`}
                 className="font-mono text-[11px] uppercase tracking-wider text-ink/55 hover:text-ink"

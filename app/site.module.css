@@ -516,7 +516,7 @@
 
 .heroTagline {
   margin-top: clamp(12px, 1.6vw, 20px) !important;
-  font-size: clamp(15px, 1.6vw, 21px);
+  font-size: clamp(17px, 1.95vw, 26px);
   font-weight: 300;
   color: var(--c-tagline);
   animation-delay: 0.15s !important;
@@ -547,6 +547,42 @@
 .scrollCue:hover {
   border-color: var(--c-accent-soft);
   color: var(--c-strong);
+}
+
+/* Lema: contorno de color que recorre las letras (ShimmerTagline.tsx) */
+
+@keyframes letterGlow {
+  0%,
+  100% {
+    -webkit-text-stroke-color: transparent;
+    text-shadow: none;
+  }
+  4% {
+    -webkit-text-stroke-color: var(--c);
+    text-shadow: 0 0 5px var(--g);
+  }
+  9.5% {
+    -webkit-text-stroke-color: transparent;
+    text-shadow: none;
+  }
+}
+
+.shimmer {
+  white-space: pre-wrap;
+}
+
+.shimmer span {
+  --c: var(--cl);
+  --g: var(--gl);
+  -webkit-text-stroke: 0.3px transparent;
+  /* Cada pasada dura lo mismo que antes; el resto del ciclo es pausa. */
+  animation: letterGlow 8s ease-in-out infinite;
+  animation-delay: calc(var(--i) * 55ms + 1.2s);
+}
+
+:global(html[data-theme="dark"]) .shimmer span {
+  --c: var(--cd);
+  --g: var(--gd);
 }
 
 /* ---------- Campaña destacada ---------- */

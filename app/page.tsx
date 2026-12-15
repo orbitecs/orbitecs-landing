@@ -23,6 +23,7 @@ import {
 import { CALENDLY_URL } from "@/lib/contact"
 import { SiteHeader } from "./components/site/SiteHeader"
 import { Logo } from "./components/site/Logo"
+import { ShimmerTagline } from "./components/site/ShimmerTagline"
 import { ScrollEffects } from "./components/site/ScrollEffects"
 import { CampaignCard } from "./components/site/CampaignCard"
 import s from "./site.module.css"
@@ -87,7 +88,7 @@ export default function Home() {
               <span className={s.srOnly}>Orbitecs</span>
               <Logo className={s.heroLogo} aria-hidden="true" />
             </h1>
-            <p className={s.heroTagline}>The Agentic Solutions Company</p>
+            <ShimmerTagline className={s.heroTagline} text="The Agentic Solutions Company" />
             <a href={CALENDLY_URL} className={s.glowButton}>
               Agenda una reunión <ArrowRight size={16} aria-hidden="true" />
             </a>

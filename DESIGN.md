@@ -37,6 +37,7 @@ El azul es la única señal de color. Verde y ámbar solo aparecen como estados 
 ## Movimiento
 
 - **Única animación continua:** las órbitas de la portada (`app/components/site/OrbitHero.tsx`, canvas 2D, sin dependencias). Cuatro anillos de línea fina en perspectiva, más nítidos al frente. Un agente recorre cada anillo; al acercar el cursor (o el dedo), cada agente acelera por su órbita hasta el punto más cercano al cursor y deja una estela breve. Sin cursor, vuelven a su ritmo.
+- **Lema de la portada** (`ShimmerTagline.tsx`): un contorno de color de 0,3 px con un brillo muy suave recorre las letras de izquierda a derecha cada 8 s (la pasada dura unos 2 s; el resto es pausa). Cada letra toma un tono del espectro de marca (azul, violeta, magenta y cian, con valores propios para cada tema), así que el tramo encendido forma un degradado. El texto se lee igual sin el efecto.
 - **Todo lo demás se mueve con el scroll** (`ScrollEffects.tsx`), y una vez que entra queda quieto:
   - `data-reveal="up|left|right|out|out-left|scale"`: entradas desde abajo, desde los lados o desde fuera del marco.
   - `data-reveal="lines"` con `.line > span`: títulos que entran línea por línea.
@@ -61,6 +62,6 @@ El azul es la única señal de color. Verde y ámbar solo aparecen como estados 
 
 ## Reglas
 
-- No agregar animaciones continuas fuera de la portada.
+- No agregar animaciones continuas fuera de la portada (las órbitas y el lema son las únicas).
 - Público de negocio: nada de terminales, tipografía monoespaciada ni estética de código.
 - Las maquetas muestran lo que ve un gerente (estados, conversaciones, resultados), no paneles técnicos.

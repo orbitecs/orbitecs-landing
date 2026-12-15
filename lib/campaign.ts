@@ -17,6 +17,8 @@ export type FeaturedCampaign = {
   endsAt: string
   /** Estilo navideño: tonos rojos y nieve cayendo dentro de la tarjeta. */
   festive?: boolean
+  /** Perfil de Instagram de la campaña; si existe, se muestra su ícono junto al botón. */
+  instagramUrl?: string
 }
 
 export const featuredCampaign: FeaturedCampaign | null = {
@@ -29,4 +31,5 @@ export const featuredCampaign: FeaturedCampaign | null = {
   url: "https://llamameviejitopascuero.cl/",
   endsAt: "2026-12-26T00:00:00-03:00",
   festive: true,
+  instagramUrl: "https://www.instagram.com/llamameviejitopascuero/",
 }

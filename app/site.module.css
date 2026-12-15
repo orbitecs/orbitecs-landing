@@ -593,10 +593,39 @@
   color: var(--c-muted);
 }
 
-.campaignCta {
+.campaignActions {
   grid-column: 2;
-  justify-self: start;
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
   margin-top: 10px;
+}
+
+.campaignSocial {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--c-control-line);
+  color: var(--c-strong) !important;
+  transition: border-color 0.25s ease, background 0.25s ease, transform 0.25s ease;
+}
+
+.campaignSocial:hover {
+  border-color: var(--c-line-strong);
+  background: var(--c-wash);
+  transform: translateY(-1px);
+}
+
+.campaignFestive .campaignSocial:hover {
+  border-color: rgba(255, 92, 92, 0.6);
+  color: #ff5c5c !important;
+}
+
+.campaignCta {
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -686,7 +715,6 @@
 }
 
 .campaignFestive .campaignBody,
-.campaignFestive .campaignCta,
 .campaignFestive .campaignPulse {
   position: relative;
   z-index: 1;

@@ -1,7 +1,7 @@
 "use client"
 
 import { useEffect, useState } from "react"
-import { ArrowUpRight, X } from "lucide-react"
+import { ArrowUpRight, Instagram, X } from "lucide-react"
 import { featuredCampaign } from "@/lib/campaign"
 import styles from "../../site.module.css"
 
@@ -59,9 +59,23 @@ export function CampaignCard() {
         <p className={styles.campaignTitle}>{c.title}</p>
         <p className={styles.campaignText}>{c.description}</p>
       </div>
-      <a href={c.url} target="_blank" rel="noopener noreferrer" className={styles.campaignCta}>
-        {c.ctaLabel} <ArrowUpRight size={15} aria-hidden="true" />
-      </a>
+      <div className={styles.campaignActions}>
+        <a href={c.url} target="_blank" rel="noopener noreferrer" className={styles.campaignCta}>
+          {c.ctaLabel} <ArrowUpRight size={15} aria-hidden="true" />
+        </a>
+        {c.instagramUrl && (
+          <a
+            href={c.instagramUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={styles.campaignSocial}
+            aria-label="Instagram de la campaña"
+            title="Instagram de la campaña"
+          >
+            <Instagram size={16} aria-hidden="true" />
+          </a>
+        )}
+      </div>
       <button type="button" className={styles.campaignClose} onClick={dismiss} aria-label="Cerrar aviso de campaña">
         <X size={14} aria-hidden="true" />
       </button>

@@ -30,7 +30,7 @@ La landing explica esa oferta y lleva a agendar una reunión en https://calendly
 
 ## Brand Commitments
 
-Nombre: Orbitecs. Lema en inglés: «The Agentic Solutions Company»; el resto del sitio en español. Logo original en PNG negro (círculos concéntricos en la O); en fondo oscuro se muestra invertido, sin modificar el archivo. En los textos se habla de «soluciones agénticas», no de «agentes» como categoría.
+Nombre: Orbitecs. Lema en inglés: «The Agentic Solutions Company»; el resto del sitio en español. Logo original en PNG negro con fondo blanco (`public/brand/orbitecs-logo.png`, se conserva). En la web se usa su versión vectorial transparente (`public/brand/orbitecs-logo.svg` y el componente `Logo.tsx`), que toma el color de cada tema. En los textos se habla de «soluciones agénticas», no de «agentes» como categoría.
 
 ## Evidence on Hand
 

@@ -10,7 +10,7 @@ Todo sale de los círculos concéntricos del logo. La portada es un sistema de �
 - El selector es `ThemeToggle.tsx` (sol y luna en el encabezado, también en móvil).
 - Los colores son tokens: `.root` define el oscuro y `html[data-theme="light"] .root` el claro. No escribir colores fijos en los estilos; si hace falta uno nuevo, se agrega como token en ambos temas.
 - El tema oscuro es el diseño original aprobado y no se modifica.
-- Las órbitas de la portada observan `data-theme`: en el oscuro brillan (mezcla aditiva sobre negro); en el claro son partículas grafito y azules sobre el fondo, con agentes más pequeños y tenues.
+- Las órbitas de la portada observan `data-theme`: líneas claras en el oscuro y grafito en el claro, con el agente principal en azul.
 
 ## Color
 
@@ -36,7 +36,7 @@ El azul es la única señal de color. Verde y ámbar solo aparecen como estados 
 
 ## Movimiento
 
-- **Única animación continua:** las órbitas de partículas de la portada (`app/components/site/OrbitHero.tsx`, three.js). Las partículas fluyen por su órbita, se apartan al paso del puntero y vuelven a su recorrido. Un agente luminoso recorre cada anillo.
+- **Única animación continua:** las órbitas de la portada (`app/components/site/OrbitHero.tsx`, canvas 2D, sin dependencias). Cuatro anillos de línea fina en perspectiva, más nítidos al frente. Un agente recorre cada anillo; al acercar el cursor (o el dedo), cada agente acelera por su órbita hasta el punto más cercano al cursor y deja una estela breve. Sin cursor, vuelven a su ritmo.
 - **Todo lo demás se mueve con el scroll** (`ScrollEffects.tsx`), y una vez que entra queda quieto:
   - `data-reveal="up|left|right|out|out-left|scale"`: entradas desde abajo, desde los lados o desde fuera del marco.
   - `data-reveal="lines"` con `.line > span`: títulos que entran línea por línea.
@@ -47,7 +47,7 @@ El azul es la única señal de color. Verde y ámbar solo aparecen como estados 
 ## Componentes
 
 - **Botón con borde de luz** (`.glowButton`): fondo oscuro, borde con un destello que recorre el contorno, flecha que avanza al pasar el mouse.
-- **Tarjeta de campaña** (`CampaignCard.tsx`): vidrio esmerilado, esquina inferior izquierda recta, punto azul pulsante. Se configura en `lib/campaign.ts`.
+- **Tarjeta de campaña** (`CampaignCard.tsx`): vidrio esmerilado, esquina inferior izquierda recta, punto pulsante, variante festiva opcional e ícono de Instagram opcional. Se configura en `lib/campaign.ts`.
 - **Pilares y bloque «A medida»:** esquinas asimétricas (radio grande en una o dos esquinas opuestas) y degradado azul tenue.
 - **Escenarios de producto** (`.stage`): capas superpuestas (halo, plano trasero girado, panel principal, piezas flotantes que llegan desde fuera del marco). Siempre con la nota «Imagen ilustrativa».
 - **Divisiones** (`Arc` en `app/page.tsx`): variantes `crest`, `wave` y `dip`.

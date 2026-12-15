@@ -1,4 +1,3 @@
-import Image from "next/image"
 import Link from "next/link"
 import { HeroBackground } from "./components/site/HeroBackground"
 import {
@@ -23,6 +22,7 @@ import {
 } from "lucide-react"
 import { CALENDLY_URL } from "@/lib/contact"
 import { SiteHeader } from "./components/site/SiteHeader"
+import { Logo } from "./components/site/Logo"
 import { ScrollEffects } from "./components/site/ScrollEffects"
 import { CampaignCard } from "./components/site/CampaignCard"
 import s from "./site.module.css"
@@ -84,7 +84,8 @@ export default function Home() {
           <div className={s.heroVeil} aria-hidden="true" />
           <div className={s.heroCopy}>
             <h1 id="hero-title" className={s.heroTitle}>
-              Orbitecs
+              <span className={s.srOnly}>Orbitecs</span>
+              <Logo className={s.heroLogo} aria-hidden="true" />
             </h1>
             <p className={s.heroTagline}>The Agentic Solutions Company</p>
             <a href={CALENDLY_URL} className={s.glowButton}>
@@ -440,7 +441,7 @@ export default function Home() {
       <footer className={s.footer}>
         <div className={`${s.container} ${s.footerInner}`}>
           <div className={s.footerBrand}>
-            <Image src="/brand/orbitecs-logo.png" alt="Orbitecs" width={1657} height={488} />
+            <Logo className={s.footerLogo} />
             <p>The Agentic Solutions Company</p>
           </div>
           <nav aria-label="Pie de página" className={s.footerNav}>

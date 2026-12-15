@@ -44,6 +44,13 @@ El azul es la única señal de color. Verde y ámbar solo aparecen como estados 
   - `data-parallax="0.1"`: la capa se desplaza a su velocidad solo mientras se hace scroll.
 - El escalonamiento se controla con `transition-delay` en línea.
 
+## Logo
+
+- Vector trazado desde el PNG original (coincide en un 99,4 % de los píxeles): `public/brand/orbitecs-logo.svg` y `app/components/site/Logo.tsx`, con `currentColor`.
+- **Portada:** el logo grande reemplaza al título escrito (el `h1` conserva el texto «Orbitecs» para lectores de pantalla).
+- **Menú:** el logo pequeño está oculto mientras se ve la portada y aparece con un fundido al bajar (o al abrir el menú en móvil).
+- **Pie:** logo en el color del texto.
+
 ## Componentes
 
 - **Botón con borde de luz** (`.glowButton`): fondo oscuro, borde con un destello que recorre el contorno, flecha que avanza al pasar el mouse.

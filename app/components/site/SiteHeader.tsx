@@ -1,10 +1,10 @@
 "use client"
 
-import Image from "next/image"
 import { useEffect, useState } from "react"
 import { Menu, X } from "lucide-react"
 import { CALENDLY_URL } from "@/lib/contact"
 import { ThemeToggle } from "./ThemeToggle"
+import { Logo } from "./Logo"
 import styles from "../../site.module.css"
 
 const links = [
@@ -15,10 +15,15 @@ const links = [
 
 export function SiteHeader() {
   const [scrolled, setScrolled] = useState(false)
+  // En la portada el logo ya está en grande: el del menú aparece al dejarla atrás.
+  const [pastHero, setPastHero] = useState(false)
   const [open, setOpen] = useState(false)
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 24)
+    const onScroll = () => {
+      setScrolled(window.scrollY > 24)
+      setPastHero(window.scrollY > window.innerHeight * 0.55)
+    }
     onScroll()
     window.addEventListener("scroll", onScroll, { passive: true })
     return () => window.removeEventListener("scroll", onScroll)
@@ -27,8 +32,14 @@ export function SiteHeader() {
   return (
     <header className={`${styles.header} ${scrolled ? styles.headerScrolled : ""} ${open ? styles.headerOpen : ""}`}>
       <div className={styles.headerInner}>
-        <a href="#inicio" className={styles.brand} aria-label="Orbitecs, inicio" onClick={() => setOpen(false)}>
-          <Image src="/brand/orbitecs-logo.png" alt="Orbitecs" width={1657} height={488} priority />
+        <a
+          href="#inicio"
+          className={`${styles.brand} ${pastHero || open ? styles.brandVisible : ""}`}
+          aria-label="Orbitecs, inicio"
+          tabIndex={pastHero || open ? undefined : -1}
+          onClick={() => setOpen(false)}
+        >
+          <Logo aria-hidden="true" />
         </a>
         <nav className={styles.nav} aria-label="Principal">
           {links.map((l) => (

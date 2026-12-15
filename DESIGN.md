@@ -55,7 +55,7 @@ El azul es la única señal de color. Verde y ámbar solo aparecen como estados 
 ## Componentes
 
 - **Botón con borde de luz** (`.glowButton`): fondo oscuro, borde con un destello que recorre el contorno, flecha que avanza al pasar el mouse.
-- **Tarjeta de campaña** (`CampaignCard.tsx`): vidrio esmerilado, esquina inferior izquierda recta, punto pulsante, variante festiva opcional e ícono de Instagram opcional. Se configura en `lib/campaign.ts`.
+- **Tarjeta de campaña** (`CampaignCard.tsx`): vidrio esmerilado, esquina inferior izquierda recta, punto pulsante, variante festiva opcional e íconos opcionales de Instagram y Facebook. Se configura en `lib/campaign.ts`.
 - **Pilares y bloque «A medida»:** esquinas asimétricas (radio grande en una o dos esquinas opuestas) y degradado azul tenue.
 - **Escenarios de producto** (`.stage`): capas superpuestas (halo, plano trasero girado, panel principal, piezas flotantes que llegan desde fuera del marco). Siempre con la nota «Imagen ilustrativa».
 - **Divisiones** (`Arc` en `app/page.tsx`): variantes `crest`, `wave` y `dip`.

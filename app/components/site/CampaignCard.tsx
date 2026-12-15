@@ -1,7 +1,7 @@
 "use client"
 
 import { useEffect, useState } from "react"
-import { ArrowUpRight, Instagram, X } from "lucide-react"
+import { ArrowUpRight, Facebook, Instagram, X } from "lucide-react"
 import { featuredCampaign } from "@/lib/campaign"
 import styles from "../../site.module.css"
 
@@ -73,6 +73,18 @@ export function CampaignCard() {
             title="Instagram de la campaña"
           >
             <Instagram size={16} aria-hidden="true" />
+          </a>
+        )}
+        {c.facebookUrl && (
+          <a
+            href={c.facebookUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={styles.campaignSocial}
+            aria-label="Facebook de la campaña"
+            title="Facebook de la campaña"
+          >
+            <Facebook size={16} aria-hidden="true" />
           </a>
         )}
       </div>

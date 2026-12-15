@@ -19,6 +19,8 @@ export type FeaturedCampaign = {
   festive?: boolean
   /** Perfil de Instagram de la campaña; si existe, se muestra su ícono junto al botón. */
   instagramUrl?: string
+  /** Página de Facebook de la campaña; si existe, se muestra su ícono junto al botón. */
+  facebookUrl?: string
 }
 
 export const featuredCampaign: FeaturedCampaign | null = {
@@ -32,4 +34,5 @@ export const featuredCampaign: FeaturedCampaign | null = {
   endsAt: "2026-12-26T00:00:00-03:00",
   festive: true,
   instagramUrl: "https://www.instagram.com/llamameviejitopascuero/",
+  facebookUrl: "https://www.facebook.com/profile.php?id=61597372151509",
 }
